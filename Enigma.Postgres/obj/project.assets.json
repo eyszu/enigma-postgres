@@ -8,24 +8,27 @@
     "net10.0": []
   },
   "packageFolders": {
-    "/home/asyong/.nuget/packages/": {}
+    "C:\\Users\\asyong\\.nuget\\packages\\": {}
   },
   "project": {
-    "version": "0.1.0",
+    "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/mnt/c/Users/asyong/Downloads/enigma/src/Enigma.Postgres/Enigma.Postgres.csproj",
-      "projectName": "Enigma.Postgres",
-      "projectPath": "/mnt/c/Users/asyong/Downloads/enigma/src/Enigma.Postgres/Enigma.Postgres.csproj",
-      "packagesPath": "/home/asyong/.nuget/packages/",
-      "outputPath": "/mnt/c/Users/asyong/Downloads/enigma/src/Enigma.Postgres/obj/",
+      "projectUniqueName": "C:\\Users\\asyong\\Documents\\Development\\Enigma-Postgres\\Enigma.Postgres\\Enigma.Postgres.csproj",
+      "projectName": "Enigma-Postgres",
+      "projectPath": "C:\\Users\\asyong\\Documents\\Development\\Enigma-Postgres\\Enigma.Postgres\\Enigma.Postgres.csproj",
+      "packagesPath": "C:\\Users\\asyong\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\asyong\\Documents\\Development\\Enigma-Postgres\\Enigma.Postgres\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/home/asyong/.nuget/NuGet/NuGet.Config"
+        "C:\\Users\\asyong\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
       ],
       "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -68,7 +71,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/home/asyong/.dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

@@ -1,9 +1,17 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
     <RootNamespace>Enigma.Postgres</RootNamespace>
     <AssemblyName>Enigma.Postgres</AssemblyName>
+    <PackageId>Enigma-Postgres</PackageId>
     <Version>1.0.0</Version>
     <Description>A small async PostgreSQL client (wire protocol v3) with a pool and transactions.</Description>
+    <PackageTags>sql;postgres;postgresql;async</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>    
+    <RepositoryUrl>https://github.com/eyszu/enigma-postgres</RepositoryUrl>
     <NoWarn>$(NoWarn);CS1591</NoWarn>
   </PropertyGroup>
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>    
 </Project>
