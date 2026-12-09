@@ -1,0 +1,11 @@
+/mnt/c/Users/asyong/Downloads/enigma/src/Enigma.Postgres/bin/Debug/net10.0/Enigma.Postgres.deps.json
+/mnt/c/Users/asyong/Downloads/enigma/src/Enigma.Postgres/bin/Debug/net10.0/Enigma.Postgres.dll
+/mnt/c/Users/asyong/Downloads/enigma/src/Enigma.Postgres/bin/Debug/net10.0/Enigma.Postgres.pdb
+/mnt/c/Users/asyong/Downloads/enigma/src/Enigma.Postgres/obj/Debug/net10.0/Enigma.Postgres.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/c/Users/asyong/Downloads/enigma/src/Enigma.Postgres/obj/Debug/net10.0/Enigma.Postgres.AssemblyInfoInputs.cache
+/mnt/c/Users/asyong/Downloads/enigma/src/Enigma.Postgres/obj/Debug/net10.0/Enigma.Postgres.AssemblyInfo.cs
+/mnt/c/Users/asyong/Downloads/enigma/src/Enigma.Postgres/obj/Debug/net10.0/Enigma.Postgres.csproj.CoreCompileInputs.cache
+/mnt/c/Users/asyong/Downloads/enigma/src/Enigma.Postgres/obj/Debug/net10.0/Enigma.Postgres.dll
+/mnt/c/Users/asyong/Downloads/enigma/src/Enigma.Postgres/obj/Debug/net10.0/refint/Enigma.Postgres.dll
+/mnt/c/Users/asyong/Downloads/enigma/src/Enigma.Postgres/obj/Debug/net10.0/Enigma.Postgres.pdb
+/mnt/c/Users/asyong/Downloads/enigma/src/Enigma.Postgres/obj/Debug/net10.0/ref/Enigma.Postgres.dll
